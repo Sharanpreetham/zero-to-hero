@@ -26,7 +26,7 @@ The dataset is downloaded only by the explicit setup command. It is not bundled 
 
 ## Evidence and limits
 
-Saved notebook output reports training cross-entropy 1.7667 and validation cross-entropy 1.9927, using an 80/10/10 word split. These are historical notebook values, not a newly reproduced full training run; no test-set score is reported.
+The saved notebook is a complete run from a clean kernel: training cross-entropy 1.767 and validation cross-entropy 1.985, using an 80/10/10 word split. An earlier run gave 1.767 and 1.993. No test-set score is reported.
 
 This is a hierarchical character model inspired by WaveNet, not the original audio WaveNet. Training uses 200,001 updates. A larger context does not by itself establish better performance without matched experiments.
 
