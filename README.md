@@ -19,7 +19,7 @@ Losses are mean cross-entropy in nats per character, so lower is better. Guessin
 ## Reading the numbers
 
 - Steps 1, 2 and 4 use the same list of 32,033 names, split 80/10/10. Steps 1 and 2 share one split. Step 4 shuffles twice, so its validation names differ. That matters little: the bigram scores 2.4533 on one split and 2.4538 on the other.
-- The list repeats some names, and 424 of them fall in both training and validation. This makes every score on names slightly optimistic.
+- The list repeats some names, so about 400 of the 3,203 validation names also appear in training. Every score on names is optimistic for that reason.
 - Steps 2 and 4 differ in depth and size as well as context, so the gap between them is not the effect of context alone.
 - Each result is one run with one seed. No test score is reported.
 - Step 5 stops before self-attention. It is not a transformer.
