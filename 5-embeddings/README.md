@@ -4,9 +4,9 @@
 
 A character-language-model baseline with token embeddings, learned positional embeddings and a vocabulary projection. The notebook begins with a pure bigram lookup table.
 
-**[Get the browser explorer](docs/index.html)** · **[Read the notebook](tinygpt.ipynb)** · **[See the project collection](https://github.com/Sharanpreetham/SharanPreetham)**
+**[Open the browser explorer](https://sharanpreetham.github.io/zero-to-hero/5-embeddings/docs/)** · **[Read the notebook](tinygpt.ipynb)** · **[All five steps](../README.md)**
 
-To run the browser explorer, download this repository and open `docs/index.html`. It uses small examples you can change and replay.
+The explorer uses small examples you can change and replay. Nothing to install.
 
 ## What is implemented
 
@@ -14,7 +14,7 @@ To run the browser explorer, download this repository and open `docs/index.html`
 
 ## Run it
 
-Use Python 3.12 in a virtual environment. From this repository's root:
+Use Python 3.12 in a virtual environment. From this folder:
 
 ```shell
 python -m pip install -r requirements.txt
@@ -26,7 +26,7 @@ The dataset is downloaded only by the explicit setup command. It is not bundled 
 
 ## Evidence and limits
 
-The script reports sampled training and validation cross-entropy for the current run. No completed Transformer result is claimed. Tests cover backward propagation and generation beyond the positional embedding limit.
+With the default seed, 3,000 steps give a validation cross-entropy of 2.513 on Tiny Shakespeare, averaged over 20 sampled batches. No completed Transformer result is claimed. Tests cover backward propagation and generation beyond the positional embedding limit.
 
 Self-attention, multi-head attention and Transformer blocks are not implemented. Each output position sees its own token and position; adding positional embeddings does not make earlier tokens communicate.
 

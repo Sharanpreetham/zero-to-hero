@@ -4,9 +4,9 @@
 
 Character-level MLP experiments with learned embeddings, a three-character context, custom layers and batch normalization. The notebook exposes both activations and gradients.
 
-**[Get the browser explorer](docs/index.html)** · **[Read the notebook](MoreMakeMore.ipynb)** · **[See the project collection](https://github.com/Sharanpreetham/SharanPreetham)**
+**[Open the browser explorer](https://sharanpreetham.github.io/zero-to-hero/2-mlp/docs/)** · **[Read the notebook](MoreMakeMore.ipynb)** · **[All five steps](../README.md)**
 
-To run the browser explorer, download this repository and open `docs/index.html`. It uses small examples you can change and replay.
+The explorer uses small examples you can change and replay. Nothing to install.
 
 ## What is implemented
 
@@ -14,7 +14,7 @@ The main runnable path uses 10-dimensional embeddings and a deep stack of 100-un
 
 ## Run it
 
-Use Python 3.12 in a virtual environment. From this repository's root:
+Use Python 3.12 in a virtual environment. From this folder:
 
 ```shell
 python -m pip install -r requirements.txt

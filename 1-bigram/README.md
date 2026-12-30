@@ -4,9 +4,9 @@
 
 Two views of the same character-level language model: a smoothed transition table and a PyTorch network that learns next-character probabilities.
 
-**[Get the browser explorer](docs/index.html)** · **[Read the notebook](MakeMore.ipynb)** · **[See the project collection](https://github.com/Sharanpreetham/SharanPreetham)**
+**[Open the browser explorer](https://sharanpreetham.github.io/zero-to-hero/1-bigram/docs/)** · **[Read the notebook](MakeMore.ipynb)** · **[All five steps](../README.md)**
 
-To run the browser explorer, download this repository and open `docs/index.html`. It uses small examples you can change and replay.
+The explorer uses small examples you can change and replay. Nothing to install.
 
 ## What is implemented
 
@@ -14,7 +14,7 @@ Count adjacent characters, normalize each row into a distribution, sample new st
 
 ## Run it
 
-Use Python 3.12 in a virtual environment. From this repository's root:
+Use Python 3.12 in a virtual environment. From this folder:
 
 ```shell
 python -m pip install -r requirements.txt
@@ -26,7 +26,7 @@ The dataset is downloaded only by the explicit setup command. It is not bundled 
 
 ## Evidence and limits
 
-The historical notebook reports a count-model training negative log-likelihood of about 2.4544. It uses the same corpus for fitting and scoring; this is not a held-out result. The browser demo recomputes a smaller table from editable example names.
+The historical notebook reports a count-model training negative log-likelihood of about 2.4544. It uses the same corpus for fitting and scoring; this is not a held-out result. `python heldout.py` fits the same kind of table on 80% of the names and scores the next 10%: 2.455 train, 2.453 validation. The browser demo recomputes a smaller table from editable example names.
 
 A bigram sees only the immediately preceding character. It can model local spelling patterns but cannot reason about long-range structure.
 

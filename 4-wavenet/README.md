@@ -4,9 +4,9 @@
 
 A WaveNet-inspired character model that progressively combines adjacent context representations. Custom PyTorch-style layers make the tensor shapes and normalization behavior explicit.
 
-**[Get the browser explorer](docs/index.html)** · **[Read the notebook](WaveNet.ipynb)** · **[See the project collection](https://github.com/Sharanpreetham/SharanPreetham)**
+**[Open the browser explorer](https://sharanpreetham.github.io/zero-to-hero/4-wavenet/docs/)** · **[Read the notebook](WaveNet.ipynb)** · **[All five steps](../README.md)**
 
-To run the browser explorer, download this repository and open `docs/index.html`. It uses small examples you can change and replay.
+The explorer uses small examples you can change and replay. Nothing to install.
 
 ## What is implemented
 
@@ -14,7 +14,7 @@ Eight characters become four pairs, then two groups, then one context vector. Th
 
 ## Run it
 
-Use Python 3.12 in a virtual environment. From this repository's root:
+Use Python 3.12 in a virtual environment. From this folder:
 
 ```shell
 python -m pip install -r requirements.txt
